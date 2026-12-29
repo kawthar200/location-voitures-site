@@ -21,7 +21,7 @@ export default function Navbar() {
           className="logo"
           onClick={closeMenu}
         >
-          🚗 Location Auto
+          🚗 Nadocar
         </Link>
 
 
