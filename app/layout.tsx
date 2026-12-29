@@ -3,8 +3,8 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Location Auto",
-  description: "Agence de location de voitures",
+  title: "Nadocar - Location de voitures",
+  description: "Nadocar, agence de location de voitures",
 };
 
 export default function RootLayout({
