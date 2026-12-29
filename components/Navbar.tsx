@@ -21,7 +21,7 @@ export default function Navbar() {
           className="logo"
           onClick={closeMenu}
         >
-         <img src="/images/logo.png" alt="Nadocar" style={{ height: 52, width: "auto" }} />
+         <img src="/images/logo.jfif" alt="Nadocar" style={{ height: 52, width: "auto" }} />
         </Link>
 
 
