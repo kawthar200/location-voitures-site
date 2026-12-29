@@ -125,8 +125,8 @@ export default function ContactPage() {
                   Email
                 </span>
 
-                <a href="mailto:contact@locationauto.ma">
-                  contact@locationauto.ma
+              <a href="mailto:contact@nadocar.ma">
+                     contact@nadocar.ma
                 </a>
               </div>
 
